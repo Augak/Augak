@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Kastine Augak
 
-<!--
-**Augak/Augak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software developer in Fort Portal, Uganda, and co-founder and CTO of SomaGPT. I build for the web and mobile, with a particular interest in education, music and useful everyday tools.
 
-Here are some ideas to get you started:
+## Things I’m building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [SomaGPT](https://github.com/Augak/Somagpt) — an AI education project for learners and educators.
+- [muzi](https://github.com/Augak/music-learning-app) — a music-learning app in development, inspired by my own experience learning to read and compose music.
+- [Gamzi](https://github.com/Augak/gamzi) — a puzzle game hub prototype.
+- [Zip Infinite](https://github.com/Augak/zip-infinite) — a mobile-friendly path puzzle game.
+- [Jobora](https://tryjobora.com/) — a job discovery service built with my team.
+
+Find out more on [my website](https://kastineaugak.netlify.app/).
