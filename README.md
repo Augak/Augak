@@ -1,6 +1,10 @@
+<div align="center"><img src="assets/github-banner.svg" alt="Kastine Augak" width="100%" /><br/><img src="assets/project-mark.svg" alt="Profile presentation mark" width="60" /></div>
+
 # Hi, I’m Kastine Augak
 
 I’m a software developer in Fort Portal, Uganda, and co-founder and CTO of SomaGPT. I build for the web and mobile, with a particular interest in education, music and useful everyday tools.
+
+**Repository scope:** This is a GitHub profile README, not an application repository; no software stack is claimed here.
 
 ## Things I’m building
 
