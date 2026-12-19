@@ -27,6 +27,12 @@ I make music too. I’m interested in the ways technology can make learning and 
 
 Also working with **React Native, Expo, Vite and Supabase**.
 
+## GitHub trophies
+
+![GitHub trophy card for Augak](https://trophygithubreadmelang.cybee.dpdns.org/?username=Augak&theme=flat&column=4&no-bg=true&no-frame=true)
+
+[See GitHub achievements](https://github.com/Augak?tab=achievements)
+
 ## GitHub stats
 
 ![Kastine’s GitHub stats](https://github-readme-stats.vercel.app/api?username=Augak&show_icons=true&theme=github_dark&hide_border=true)
