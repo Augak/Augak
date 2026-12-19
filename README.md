@@ -1,5 +1,3 @@
-# README.md
-
 # Hi, I’m Kastine Augak
 
 **Software developer · Builder · Musician**  
@@ -25,7 +23,7 @@ I make music too. I’m interested in the ways technology can make learning and 
 
 ## Technologies
 
-      Also working with **React Native, Expo, Vite and Supabase**.
+Also working with **React Native, Expo, Vite and Supabase**.
 
 ## Achievements
 
