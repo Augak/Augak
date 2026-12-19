@@ -3,13 +3,20 @@
 **Software developer · Builder · Musician**  
 Fort Portal, Uganda
 
-I’m Kamulindwa Augustine, co-founder and CTO of SomaGPT. I build web and mobile projects around education, music and useful everyday tools. I care about making technology accessible and turning ideas into things people can actually use.
+I’m Kamulindwa Augustine, a software developer building useful technology, exploring music and sharing what I learn.
 
 [Website](https://augak.github.io/) · [X](https://x.com/kastine_augak) · [GitHub](https://github.com/Augak)
 
 [View my GitHub profile](https://github.com/Augak)
 
 ---
+
+## Milestones and roles
+
+- **SomaGPT**: Co-founder and CTO, working on education technology.
+- **Jobora**: Product & Finance Manager on the founding team, helping build a global job discovery service.
+- **muzi**: Building a music-learning app.
+- **Gamzi and Zip Infinite**: Building puzzle and game projects.
 
 ## What I’m building
 
