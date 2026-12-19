@@ -9,6 +9,8 @@ I’m Kamulindwa Augustine, co-founder and CTO of SomaGPT. I build web and mobil
 
 [![Website](https://img.shields.io/badge/Website-1F6F68?style=for-the-badge&logo=googlechrome&logoColor=white)](https://augak.github.io/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kastine_augak) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Augak)
 
+[Preview my GitHub profile](https://github.com/Augak)
+
 ---
 
 ## What I’m building
