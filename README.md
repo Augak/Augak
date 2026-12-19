@@ -41,4 +41,4 @@ Also working with **React Native, Expo, Vite and Supabase**.
 
 ---
 
-[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastine_augak)
+[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastine_augak) · [Support my work](https://buymerolex.org/kastineaugak)
