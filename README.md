@@ -7,7 +7,7 @@ Fort Portal, Uganda
 
 I’m Kamulindwa Augustine, co-founder and CTO of SomaGPT. I build web and mobile projects around education, music and useful everyday tools. I care about making technology accessible and turning ideas into things people can actually use.
 
-[![Website](https://img.shields.io/badge/Website-1F6F68?style=for-the-badge&logo=googlechrome&logoColor=white)](https://augak.github.io/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kastineaugak) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Augak)
+[![Website](https://img.shields.io/badge/Website-1F6F68?style=for-the-badge&logo=googlechrome&logoColor=white)](https://augak.github.io/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kastine_augak) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Augak)
 
 ---
 
@@ -35,4 +35,4 @@ Also working with **React Native, Expo, Vite and Supabase**.
 
 ---
 
-[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastineaugak)
+[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastine_augak)
