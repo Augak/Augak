@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Kastine Augak</title><desc id="desc">Software, learning and useful tools.</desc>
+<rect width="1200" height="300" fill="#112b28"/>
+<rect x="0" y="0" width="14" height="300" fill="#e7a866"/>
+<text x="64" y="74" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#a8cec0">FORT PORTAL · UGANDA</text>
+<text x="64" y="156" font-family="Georgia,serif" font-size="64" font-weight="700" fill="#fcf8ed">Kastine Augak</text>
+<text x="66" y="207" font-family="Arial,sans-serif" font-size="25" fill="#d5e5da">Software, learning and useful tools.</text>
+<path d="M910 64h206v172H910z" fill="none" stroke="#a8cec0" stroke-width="2"/><path d="M952 191l61-86 61 86M973 164h80" fill="none" stroke="#e7a866" stroke-width="7" stroke-linecap="square"/>
+</svg>
