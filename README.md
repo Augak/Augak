@@ -39,6 +39,12 @@ Also working with **React Native, Expo, Vite and Supabase**.
 ![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=Augak&layout=compact&theme=github_dark&hide_border=true)
 ![GitHub contribution streak](https://streak-stats.demolab.com/?user=Augak&theme=github-dark-blue&hide_border=true)
 
+## Support my work
+
+If you enjoy what I’m building, you can [buy me a Rolex](https://buymerolex.org/kastineaugak) and support my projects.
+
+[![Buy me a Rolex](https://img.shields.io/badge/Buy%20me%20a%20Rolex-1F6F68?style=for-the-badge)](https://buymerolex.org/kastineaugak)
+
 ---
 
-[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastine_augak) · [Support my work](https://buymerolex.org/kastineaugak)
+[Explore my website](https://augak.github.io/) · [Visit my other portfolio](https://kastineaugak.netlify.app/) · [Find me on X](https://x.com/kastine_augak)
